@@ -1,16 +1,64 @@
-# React + Vite
+## 🚀 What This Project Is
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains the source code for a **fully functional Expense Tracker App** built with **React + Vite**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### React Fundamentals
+- How modern React works (2026 Edition)
+- Creating clean, reusable functional components
+- Understanding JSX and component structure
 
-## React Compiler
+### Core React Concepts
+- Passing data using **props**
+- Managing state with **useState**
+- Using basic React hooks
+- Handling user events
+- Conditional rendering
+- Rendering lists dynamically
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Project
+- Complete **Expense Tracker App**
+- Add new expenses
+- List expenses dynamically
+- Calculate and format total expenses
+- Simple, responsive UI with CSS
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React.js**
+- **Vite.js**
+- **JavaScript (ES6+)**
+- **HTML5**
+- **CSS3**
+
+---
+
+## 📦 Project Features
+
+- Add expenses
+- Display expense list
+- Calculate total expenses dynamically
+- Simple and clean UI
+- Beginner-friendly React structure
+
+---
+
+## ⚙️ Getting Started
+
+### 1️⃣ Clone the Repository
+git clone https://github.com/your-username/expense-tracker-react.git
+
+### 2️⃣ Install Dependencies
+npm install
+
+### 3️⃣ Start the Development Server
+npm run dev
+
+### Your app will run locally at:
+
+http://localhost:5173
+
+## Project Screenshot:
+<img width="935" height="900" alt="expense tracker" src="https://github.com/user-attachments/assets/674af761-57e4-49e3-9f00-7e1fc0b30db3" />
+
